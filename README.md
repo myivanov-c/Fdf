@@ -11,14 +11,6 @@
 
 ---
 
-<!-- Replace the placeholder URLs below with your actual video paths after adding them to the repo -->
-
-https://github.com/user-attachments/assets/france-demo.mp4
-
-https://github.com/user-attachments/assets/japan-demo.mp4
-
----
-
 ## Overview
 
 **FdF** (Fil de Fer) is a 42 school project that renders 3D wireframe landscapes from elevation map files using **isometric** and **parallel projections**.
